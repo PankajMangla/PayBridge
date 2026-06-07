@@ -1,0 +1,39 @@
+# Build output
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+artifacts/
+publish/
+
+# Generated gRPC / protobuf code lands under obj/, but ignore stray output too
+**/Generated/
+
+# Test & coverage results
+[Tt]est[Rr]esults/
+*.trx
+*.coverage
+*.coverage.xml
+coverage*.json
+coverage*.cobertura.xml
+*.opencover.xml
+
+# IDE / editor
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userprefs
+*.DotSettings.user
+
+# Local secrets / environment overrides (NEVER commit these)
+.env
+.env.*
+appsettings.*.local.json
+*.pfx
+*.key
+
+# OS noise
+.DS_Store
+Thumbs.db
